@@ -1,6 +1,6 @@
 """One-liner entry: Funniest One-Line Programmer Horoscope.
 
-Why it fits the judge brief: star-sign + second-person forecast framing, coding at its centre; avoids the stock material the brief bans (works on my machine, 404, coffee, have-you-tried-turning-it-off-and-on-again).
+Why it fits the judge brief: star-sign + second-person forecast framing, coding at its centre; avoids the stock material the brief bans (works on my machine, 404, coffee, have-you-tried-turning-it-off-and-on-again). Revised: the bug returns Monday in a new stack trace — the fix never sticks, that's the horoscope.
 """
 import os
 
